@@ -1,0 +1,15 @@
+D:\App development assignment\week-3\program\Task-1\Task-1\bin\Debug\Task-1.exe.config
+D:\App development assignment\week-3\program\Task-1\Task-1\bin\Debug\Task-1.exe
+D:\App development assignment\week-3\program\Task-1\Task-1\bin\Debug\Task-1.pdb
+D:\App development assignment\week-3\program\Task-1\Task-1\obj\Debug\Task-1.csproj.AssemblyReference.cache
+D:\App development assignment\week-3\program\Task-1\Task-1\obj\Debug\Task-1.csproj.CoreCompileInputs.cache
+D:\App development assignment\week-3\program\Task-1\Task-1\obj\Debug\Task-1.exe
+D:\App development assignment\week-3\program\Task-1\Task-1\obj\Debug\Task-1.pdb
+C:\Users\irajn\OneDrive\Documents\Application development Course\program\program\Task-1\Task-1\bin\Debug\Task-1.exe.config
+C:\Users\irajn\OneDrive\Documents\Application development Course\program\program\Task-1\Task-1\bin\Debug\Task-1.exe
+C:\Users\irajn\OneDrive\Documents\Application development Course\program\program\Task-1\Task-1\bin\Debug\Task-1.pdb
+C:\Users\irajn\OneDrive\Documents\Application development Course\program\program\Task-1\Task-1\obj\Debug\Task-1.csproj.AssemblyReference.cache
+C:\Users\irajn\OneDrive\Documents\Application development Course\program\program\Task-1\Task-1\obj\Debug\Task-1.exe.config
+C:\Users\irajn\OneDrive\Documents\Application development Course\program\program\Task-1\Task-1\obj\Debug\Task-1.csproj.CoreCompileInputs.cache
+C:\Users\irajn\OneDrive\Documents\Application development Course\program\program\Task-1\Task-1\obj\Debug\Task-1.exe
+C:\Users\irajn\OneDrive\Documents\Application development Course\program\program\Task-1\Task-1\obj\Debug\Task-1.pdb

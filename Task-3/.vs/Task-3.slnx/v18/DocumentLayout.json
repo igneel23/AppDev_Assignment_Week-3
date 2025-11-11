@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\App development assignment\\week-3\\program\\Task-3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3A6A4A0-8F4A-414F-AAC4-17327C48D5DE}|Task-3\\Task-3.csproj|d:\\app development assignment\\week-3\\program\\task-3\\task-3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3A6A4A0-8F4A-414F-AAC4-17327C48D5DE}|Task-3\\Task-3.csproj|solutionrelative:task-3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3A6A4A0-8F4A-414F-AAC4-17327C48D5DE}|Task-3\\Task-3.csproj|d:\\app development assignment\\week-3\\program\\task-3\\task-3\\agechecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3A6A4A0-8F4A-414F-AAC4-17327C48D5DE}|Task-3\\Task-3.csproj|solutionrelative:task-3\\agechecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AgeChecker.cs",
+              "DocumentMoniker": "D:\\App development assignment\\week-3\\program\\Task-3\\Task-3\\AgeChecker.cs",
+              "RelativeDocumentMoniker": "Task-3\\AgeChecker.cs",
+              "ToolTip": "D:\\App development assignment\\week-3\\program\\Task-3\\Task-3\\AgeChecker.cs",
+              "RelativeToolTip": "Task-3\\AgeChecker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:01:47.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\App development assignment\\week-3\\program\\Task-3\\Task-3\\Program.cs",
+              "RelativeDocumentMoniker": "Task-3\\Program.cs",
+              "ToolTip": "D:\\App development assignment\\week-3\\program\\Task-3\\Task-3\\Program.cs",
+              "RelativeToolTip": "Task-3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T02:54:31.605Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
